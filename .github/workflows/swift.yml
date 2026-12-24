@@ -1,0 +1,14 @@
+import PackageDescription
+
+let package = Package(
+    name: "Xen0nDemo",
+    platforms: [.iOS(.v15)],
+    products: [.executable(name: "Xen0nDemo", targets: ["Xen0nDemo"])],
+    targets: [
+        .executableTarget(
+            name: "Xen0nDemo",
+            path: "Xen0nDemo",
+            exclude: ["Info.plist"]
+        )
+    ]
+)
